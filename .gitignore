@@ -1,0 +1,17 @@
+# Maven target directory
+target/
+
+# Local tools and JDK/Maven downloads
+temp_tools/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
